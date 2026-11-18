@@ -6,7 +6,7 @@ We'll have triweekly syncs on Mondays, Wednesdays, and Fridays at 10:15am. These
 
 ## Branches
 
-Try to name branches in a way similar to [[conventional commits](https://www.conventionalcommits.org/en/v1.0.0/)](https://www.conventionalcommits.org/en/v1.0.0/). Something like "feat/3d-bar-chart" or "fix/mobile-view-button-overlap." Clear, concise, and precise is the ideal here. 
+Try to name branches in a way similar to [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/). Something like "feat/3d-bar-chart" or "fix/mobile-view-button-overlap." Clear, concise, and precise is the ideal here. 
 
 **Branches should only be open for a few hours to days at most,** because they should always be incremental. They should open from an issue, receive a few commits, become a PR, pass the checks, get reviewed, and merged. Ideally this is happening several times a week.
 
@@ -20,7 +20,7 @@ Before every pull requests, contributors MUST complete the following tasks in or
 2. Pull and merge the latest changes from the main branch
 3. Perform a successful build on their local development machine
 4. Run and pass the full test suite
-5. If new features are being added, increment the version number in the package.json file according to [[Semantic Versioning](https://semver.org/)](https://semver.org/). Increment the index.html of the main application website to the same version number.
+5. If new features are being added, increment the version number in the package.json file according to [Semantic Versioning](https://semver.org/). Increment the index.html of the main application website to the same version number.
 
 Once a pull request is made, the Actions CI workflows will run. All checks must pass here to proceed. A review from one other teammate is required before merging. **Our goal should be never to leave a branch in review for more than a few hours at most.** 
 
@@ -29,7 +29,7 @@ Once a pull request is made, the Actions CI workflows will run. All checks must 
 Other things to check for on any PR:
 
 - Did they increment the version number if necessary?
-- Did they use [[Conventional Commit Messages?](https://www.conventionalcommits.org/en/v1.0.0/)](https://www.conventionalcommits.org/en/v1.0.0/)
+- Did they use [Conventional Commit Messages?](https://www.conventionalcommits.org/en/v1.0.0/)
 - Did they write proper docstring comments?
 - Did they write unit tests to validate the functionality of their code?
 
